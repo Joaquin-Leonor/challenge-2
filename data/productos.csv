@@ -1,0 +1,11 @@
+id,nombre,precio,stock,categoria,activo
+1,Coca Cola,1.25,10,Bebidas,True
+2,Pepsi,1.1,8,Bebidas,True
+3,Leche Entera,0.9,0,Lacteos,True
+4,Queso,2.5,6,Lacteos,True
+5,Papas Fritas,1.5,5,Snacks,True
+6,Galletas,1.75,7,Snacks,True
+7,Crema,3.75,5,Lacteos,True
+8,Queso-Crema,5.0,5,Lacteos,True
+9,Leche Descremada,8.0,0,Lacteos,True
+10,Queso Amarillo,4.0,4,Lacteos,True
